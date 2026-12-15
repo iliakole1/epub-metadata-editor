@@ -1,0 +1,8 @@
+{"harness": "2.0", "platform": "android",
+  "name": "Theorie herhalen",
+  "prompt": "Turn the Theorie-trainer into an Android Home Screen widget: a daily practice widget. One question per day (or the next spaced-repetition question that's due), answered with a tap right on the widget. Shows right or wrong, plus a short explanation or a link to the theory card. A streak and/or the number of review questions due. Tapping it opens the full trainer. Change: Wat is up met die 99 die erbij staat? En ik denk dat misschien in plaats van testen het zou leuk zijn om gewoon een stukje theorie te krijgen. Ik weet niet of de teller werkt, maar hij staat volgens mij nu gewoon net op 99.",
+  "look": {"level": 2, "style": "Road sign count", "move": "symbol", "idea": "One piece of driving theory to read today", "hero": "The card's title, Bold", "archetype": "headline", "palette": "graphite ground, amber accent, white sign face", "type": "default, title Bold"},
+  "hosts": ["iliakole1.github.io"],
+  "connector": null,
+  "updates": [{"kind": "poll", "origin": "inferred", "minutes": 360}, {"kind": "clock", "origin": "inferred", "every": 1440}]
+}
