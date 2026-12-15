@@ -1,0 +1,8 @@
+{"harness": "2.0", "platform": "android", 
+  "name": "Theorie herhalen",
+  "prompt": "Turn the Theorie-trainer into an Android Home Screen widget: a daily practice widget. One question per day (or the next spaced-repetition question that's due), answered with a tap right on the widget. Shows right or wrong, plus a short explanation or a link to the theory card. A streak and/or the number of review questions due. Tapping it opens the full trainer.",
+  "look": {"level": 2, "style": "Road sign count", "move": "symbol", "idea": "Reviews due on a sign, next question below", "hero": "The number due in a round sign disc", "archetype": "number", "palette": "graphite ground, amber accent, white sign face", "type": "default, question SemiBold"},
+  "hosts": ["iliakole1.github.io", "sinterklaas-d0541-default-rtdb.europe-west1.firebasedatabase.app"],
+  "connector": null,
+  "updates": [{"kind": "poll", "origin": "inferred", "minutes": 60}, {"kind": "clock", "origin": "inferred", "every": 1440}]
+}

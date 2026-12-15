@@ -1,0 +1,15 @@
+{
+  "level": 2,
+  "use": "personal",
+  "core": "one theory exam question with its answers to tap, right or wrong with a short explanation, streak, number of review questions due, opens the trainer",
+  "asked": "none",
+  "theme": null,
+  "manner": null,
+  "build": "word",
+  "ideas": [
+    {"name": "Answer keys", "body": "next: the question, then its answers as keys", "move": "keys", "holds": "each key is one answer, the right one lights after a tap", "own": false, "ground": "#1757AC #124486 #C4DCFF #FFD43B, dark #11305A #26436A", "rows": "answer text in a rounded key", "fit": 5},
+    {"name": "Road sign count", "body": "count: due reviews in a round sign disc", "move": "symbol", "holds": "the disc holds the number due", "own": false, "ground": "#F4F1EA #E6E0D2 #C92A2A #1B1B1B, dark #2A1414 #402020", "rows": "answer on one line", "fit": 3},
+    {"name": "Week lane", "body": "level: seven days of practice as a lane", "move": "lane", "holds": "each segment is a day practised", "own": false, "ground": "#2B2F36 #3A3F48 #FF922B #FFFFFF, dark #1B1E23 #2A2E35", "rows": "answer with a letter mark", "fit": 2},
+    {"name": "Plain card", "body": "next: question in type, answers in one box", "move": "split", "holds": "the box holds the answers", "own": false, "ground": "#FFFFFF #EEF1F5 #1C7ED6 #16191D, dark #14171B #23272E", "rows": "answer on a line with a divider", "fit": 4, "calm": true}
+  ]
+}
